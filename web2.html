@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technox 3.0 | Agni College of Technology</title>
+
+  <style>
+    /* ================= BACKGROUND ANIMATION ================= */
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      color: #fff;
+
+      background:
+        linear-gradient(-45deg,
+          rgba(121,40,202,0.7),
+          rgba(255,0,128,0.7),
+          rgba(0,229,255,0.7),
+          rgba(42,250,223,0.7)
+        ),
+        url("C:\Users\vijay\Downloads\vijay.jpeg");
+
+      background-size: 400% 400%, cover;
+      background-position: center;
+      background-attachment: fixed;
+
+      animation: gradientBG 12s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%, center; }
+      50% { background-position: 100% 50%, center; }
+      100% { background-position: 0% 50%, center; }
+    }
+
+    /* ================= COMMON STYLES ================= */
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, #ffeb3b, #00e5ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .time-box {
+      background: #ffffff;
+      color: #333;
+      padding: 18px 22px;
+      border-radius: 15px;
+      text-align: center;
+      min-width: 90px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: transform 0.3s;
+    }
+
+    .time-box:hover { transform: scale(1.08); }
+
+    .time-box span {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #7928ca;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #ffffff;
+      color: #000;
+      border-radius: 18px;
+      padding: 35px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2rem;
+      background: linear-gradient(90deg, #ff0080, #7928ca);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .poster img {
+      max-width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      transition: transform 0.4s;
+    }
+
+    .poster img:hover { transform: scale(1.03); }
+
+    ul {
+      line-height: 1.9;
+      font-size: 1.05rem;
+    }
+
+    .coordinators {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .coord {
+      background: linear-gradient(135deg, #2afadf, #4facfe);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      font-weight: 600;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .coord:hover { transform: scale(1.05); }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>TECHNOX 3.0</h1>
+    <p>Technical Symposium<br>Agni College of Technology</p>
+
+    <div class="countdown">
+      <div class="time-box"><span id="days">0</span><br>Days</div>
+      <div class="time-box"><span id="hours">0</span><br>Hours</div>
+      <div class="time-box"><span id="minutes">0</span><br>Minutes</div>
+      <div class="time-box"><span id="seconds">0</span><br>Seconds</div>
+    </div>
+  </header>
+
+  <!-- POSTER -->
+  <div class="section poster" style="text-align:center;">
+    <h2>Event Poster</h2>
+    <img src="C:\Users\vijay\Downloads\vijay.jpeg" alt="Technox 3.0 Poster">
+  </div>
+
+  <!-- RULES -->
+  <div class="section">
+    <h2>General Rules</h2>
+    <ul>
+      <li>Participants must carry a valid college ID card.</li>
+      <li>Maximum of two events per participant.</li>
+      <li>Registration fees are non-refundable.</li>
+      <li>Report 30 minutes before event time.</li>
+      <li>Judges’ decision is final.</li>
+    </ul>
+  </div>
+
+  <!-- COORDINATORS -->
+  <div class="section">
+    <h2>Event Coordinators</h2>
+    <div class="coordinators">
+      <div class="coord">Vijay Kumar<br>📞 9042144389</div>
+      <div class="coord">Sarath<br>📞 9123456780</div>
+      <div class="coord">Narayanan<br>📞 9988776655</div>
+    </div>
+  </div>
+
+  <!-- REGISTRATION -->
+  <div class="section" style="text-align:center;">
+    <h2>Event Registration</h2>
+    <a href="https://forms.gle/2h75xmQuJgYfykw39" target="_blank"
+       style="display:inline-block;padding:16px 35px;font-size:1.3rem;
+       border-radius:40px;background:linear-gradient(90deg,#ff0080,#7928ca);
+       color:#fff;text-decoration:none;font-weight:600;">
+      🚀 Register Now
+    </a>
+  </div>
+
+  <!-- LOCATION -->
+  <div class="section">
+    <h2>Event Location</h2>
+    <p style="text-align:center;">
+      📍 <b>Agni College of Technology</b>, Thalambur, Chennai – 600130
+    </p>
+
+    <iframe
+      src="https://www.google.com/maps?q=Agni+College+of+Technology&output=embed"
+      width="100%" height="350" style="border:0;border-radius:15px;"
+      loading="lazy"></iframe>
+  </div>
+
+  <footer>
+    © 2026 Agni College of Technology | Technox 3.0
+  </footer>
+
+  <!-- COUNTDOWN SCRIPT -->
+  <script>
+    const eventDate = new Date("2026-02-14T00:00:00").getTime();
+
+    setInterval(() => {
+      const now = new Date().getTime();
+      const diff = eventDate - now;
+
+      if (diff > 0) {
+        document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").innerText = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        document.getElementById("minutes").innerText = Math.floor((diff / (1000 * 60)) % 60);
+        document.getElementById("seconds").innerText = Math.floor((diff / 1000) % 60);
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
